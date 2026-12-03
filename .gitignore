@@ -10,7 +10,7 @@
 .claude/
 
 # ─── Internal planning notes (not part of the public docs) ──────────────────
-docs/
+/docs/
 
 # ─── Secrets ────────────────────────────────────────────────────────────────
 .env
